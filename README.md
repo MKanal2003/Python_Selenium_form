@@ -1,30 +1,35 @@
 # Selenium Automation - ProtoCommerce Form
 
-This project is a simple **QA automation script** using Python and Selenium to test form submission on the [ProtoCommerce Angular Practice](https://rahulshettyacademy.com/angularpractice/) website.
+E2E test automation for form submission on ProtoCommerce Angular practice website using Python and Selenium.
 
----
+## What it does
 
-## 🚀 Features
-- Opens ProtoCommerce website
-- Fills user details (name, email, password, gender, date of birth)
-- Selects options (checkbox, radio button, dropdown)
-- Submits the form
-- Captures success message and prints entered values
-- Closes browser after test
+Automates filling and submitting a web form on the ProtoCommerce demo site. Covers interactions like text input, dropdown selection, checkbox/radio button toggling, date picker, and form submission. Validates success messages and captures submitted values.
 
----
+## Setup and Run
 
-## 🛠️ Tech Stack
-- **Python 3.9+**
-- **Selenium WebDriver**
-- **ChromeDriver**
-
----
-
-## 📦 Installation & Setup
-
-1. Clone the repository
+1. Clone the repo:
    ```bash
-   git clone https://github.com/yourusername/protocommerce-selenium.git
-   cd protocommerce-selenium
+   git clone https://github.com/MKanal2003/Python_Selenium_form.git
+   cd Python_Selenium_form
+   ```
 
+2. Install dependencies:
+   ```bash
+   pip install selenium
+   ```
+
+3. Run the script:
+   ```bash
+   python Test_Web1.py
+   ```
+
+## Tech Stack
+
+- Python
+- Selenium WebDriver
+- pytest
+
+## Author
+
+Mallikarjuna Kanal
